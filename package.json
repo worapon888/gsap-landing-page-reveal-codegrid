@@ -1,0 +1,32 @@
+{
+  "name": "gsap-landing-page-reveal-codegrid",
+  "version": "1.0.0",
+  "description": "Landing page reveal animation built with GSAP and Vite.",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node -e \"if (process.platform!=='win32'){require('child_process').execSync('chmod +x node_modules/.bin/*',{stdio:'inherit'})}\"",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "host": "vite --host"
+  },
+  "keywords": [
+    "vite",
+    "gsap",
+    "landing-page",
+    "animation",
+    "frontend",
+    "codegrid"
+  ],
+  "author": "Worapon Jintajirakul",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vite": "^7.1.12"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0"
+  }
+}
